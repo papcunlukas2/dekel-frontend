@@ -9,8 +9,9 @@
         <link rel="stylesheet" href="./styles.css">
         <link rel="icon" type="image/x-icon" href="./favicon.ico">
         <script src="./script.js" defer></script>
+        <meta name="color-scheme" content="dark">
     </head>
-    <!-- Hello world! nepouzivat inline css!! style="background-color: red; " -->
+    <!-- Hello world! nepouzivat inline css!! style= background-color: red; -->
 
     <body>
         <!-- Viditelny obsah stranky -->
@@ -29,6 +30,18 @@
             <li>Text</li>
         </ol>
 
+        <form action="/">
+            <label for="text">Toto je textovy label</label>
+            <input id="text" aria-label="text"> <!-- Tu nemusi byt type text lebo to je default -->
+            <br>
+            <label for="password">Toto je password label</label>
+            <input id="password" type="password" aria-label="password" autocomplete="current-password">
+            <br>
+            <label for="number">Toto je number label</label>
+            <input id="number" type="number" aria-label="number">
+        </form>
+
     </body>
+    <!-- Koment -->
 
 </html>

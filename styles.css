@@ -6,8 +6,13 @@ body {
 
 .list {
     background: red;
+    font-size: 46px;
 }
 
 .paragraph {
-    background: blue;
+    background: green;
+}
+
+.text {
+    background: green;
 }
